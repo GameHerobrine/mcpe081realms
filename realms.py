@@ -11,7 +11,7 @@ def refresh():
 	return {
 		"accessToken": "cliffdiumware",
 		"clientId": "1337666",
-		"selectedProfile": "1337",
+		"selectedProfile": {"id": "1337"},
 		"name": "GameHerobrine"
 	}
 
